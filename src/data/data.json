@@ -1,0 +1,916 @@
+{
+  "project": {
+    "clientNumber": 1,
+    "leadId": "NEW-2026-001",
+    "status": "Demo concept built 25 Dec 2026; revised same day: 8 real insider clinic images added (About/Gallery/Why/Map), doctor Demo profile text removed from visitor UI, Why Choose friendly behaviour + modern technology cards added, all demo prices removed, Prices page removed, Facebook embed only. Clinic not contacted. WhatsApp, email, doctor roles/qualifications to be confirmed before launch.",
+    "demoLabel": "Demo concept website - details collected from public clinic sources, to be confirmed by the clinic before launch."
+  },
+  "clinic": {
+    "name": "Lumina Dental",
+    "area": "Uttara Sector 4, Dhaka",
+    "tagline": "Elevate Your Smile, Illuminate Your Life",
+    "heroBadge": "Trusted Dental Care in Uttara, Dhaka",
+    "heroTitleA": "Stronger Teeth,",
+    "heroTitleB": "Greater Confidence.",
+    "heroText": "Lumina Dental provides root canal, dental implant, orthodontics, smile design and complete cosmetic dental care for you and your family - now at our new Sector 4 location.",
+    "heroCaptionTitle": "Elevate Your Smile, Illuminate Your Life",
+    "heroCaptionSub": "Root Canal · Implant · Orthodontics · Smile Design",
+    "address": "Plot 111, Road 7, Sector 4, Uttara, Dhaka-1230 (111 Periwinkle Selina)",
+    "addressShort": "Sector 4, Uttara, Dhaka-1230",
+    "phone": "01730204001",
+    "phoneDisplay": "01730-204001",
+    "phoneTel": "+8801730204001",
+    "whatsapp": "8801730204001",
+    "whatsappDisplay": "01730-204001",
+    "hoursDisplay": "Saturday - Thursday, 10:00 AM - 1:00 PM & 3:00 PM - 8:00 PM",
+    "closedDay": "Friday",
+    "about": [
+      "Lumina Dental is a dental clinic in Sector 4, Uttara, Dhaka, now open at its new location at Plot 111, Road 7 (111 Periwinkle Selina). The clinic moved here from Sector 9 in late 2026, so please use the Sector 4 address for your visit.",
+      "The clinic offers root canal treatment, dental implants, orthodontic treatment, zirconium crowns, smile design, cosmetic fillings, surgical extraction, professional cleaning and polishing, complete dentures and teeth whitening.",
+      "With more than 20,000 followers on Facebook, Lumina Dental keeps patients updated online. This demo concept brings its services, doctors, smile results, gallery, map and appointment booking together in one clear, mobile-friendly website."
+    ],
+    "establishedNote": "Now open at our new Sector 4 location"
+  },
+  "openingHours": {
+    "timeZone": "Asia/Dhaka",
+    "sessions": [
+      [
+        10,
+        13
+      ],
+      [
+        15,
+        20
+      ]
+    ],
+    "closedDay": "Friday",
+    "display": "Sat - Thu · 10:00 AM - 1:00 PM & 3:00 - 8:00 PM · Friday closed"
+  },
+  "images": {
+    "hero": "images/hero-dentist-cutout.webp",
+    "about": "images/clinic-exterior.webp",
+    "reception": "images/clinic-exterior.webp",
+    "waiting": "images/consultation.webp",
+    "training": "images/exterior-4.webp",
+    "heroClinic": "images/clinic-exterior.webp",
+    "consultation": "images/consultation.webp",
+    "demoOperatory": "images/demo-operatory.webp",
+    "demoReception": "images/demo-reception.webp",
+    "demoSmile": "images/demo-smile-treatment.webp",
+    "treatment": "images/treatment-real.webp",
+    "beforeAfter": "images/before-after-whitening.webp",
+    "profPoster": "images/prof-shahed-jahan-poster.webp",
+    "profPortrait": "images/prof-shahed-jahan-new.webp (Monir-supplied portrait, identity to confirm)"
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "heading": "Why Patients Choose Lumina Dental",
+    "intro": "Every major dental treatment in one Sector 4 clinic - explained clearly, with easy WhatsApp appointment booking.",
+    "mainImage": {
+      "src": "images/treatment-real.webp",
+      "alt": "Real treatment photo at Lumina Dental - doctor treating a patient in the modern operatory",
+      "caption": "Real treatment photo at Lumina Dental, Sector 4",
+      "demo": false
+    },
+    "cards": [
+      {
+        "icon": "activity",
+        "title": "Root Canal & Pain Relief",
+        "text": "Severe tooth pain or deep decay? Gentle root canal treatment relieves pain and saves your natural tooth.",
+        "services": [
+          "Root Canal Treatment"
+        ],
+        "bookService": "Root Canal Treatment",
+        "image": "images/demo-operatory.webp",
+        "imageAlt": "Demo image of a modern dental treatment room",
+        "imageDemo": true,
+        "imageCaption": "Demo image"
+      },
+      {
+        "icon": "screw",
+        "title": "Dental Implant & Surgical Care",
+        "text": "Missing teeth or a difficult wisdom tooth? Fixed implant replacements and careful surgical extraction, planned after examination.",
+        "services": [
+          "Dental Implant",
+          "Surgical Extraction"
+        ],
+        "bookService": "Dental Implant",
+        "image": "images/demo-why-implant.webp",
+        "imageAlt": "Demo image of a dental implant model",
+        "imageDemo": true,
+        "imageCaption": "Demo image"
+      },
+      {
+        "icon": "smile",
+        "title": "Orthodontics / Braces",
+        "text": "Crooked, crowded or spaced teeth? Braces and orthodontic treatment straighten your smile step by step.",
+        "services": [
+          "Orthodontic Treatment"
+        ],
+        "bookService": "Orthodontic Treatment",
+        "image": "images/demo-why-braces.webp",
+        "imageAlt": "Demo image of a smile with orthodontic braces",
+        "imageDemo": true,
+        "imageCaption": "Demo image"
+      },
+      {
+        "icon": "sun",
+        "title": "Smile Design & Teeth Whitening",
+        "text": "A brighter smile, planned around you - see our real before and after whitening result, shade A3 to C1.",
+        "services": [
+          "Smile Design",
+          "Teeth Whitening"
+        ],
+        "bookService": "Teeth Whitening",
+        "image": "images/before-after-whitening.webp",
+        "imageAlt": "Real before and after teeth whitening at Lumina Dental, shade A3 to C1",
+        "imageDemo": false,
+        "imageCaption": "Real result - A3 to C1"
+      },
+      {
+        "icon": "crown",
+        "title": "Zirconium Crown & Cosmetic Filling",
+        "text": "Broken, weak or chipped teeth rebuilt strong and natural-looking with zirconium crowns and tooth-coloured fillings.",
+        "services": [
+          "Zirconium Crown",
+          "Cosmetic Filling"
+        ],
+        "bookService": "Zirconium Crown",
+        "image": "images/demo-why-crown.webp",
+        "imageAlt": "Demo image of a zirconium crown and dental model",
+        "imageDemo": true,
+        "imageCaption": "Demo image"
+      },
+      {
+        "icon": "droplets",
+        "title": "Cleaning, Denture & Family Care",
+        "text": "Scaling and polishing for healthy gums, complete dentures for eating and smiling, and gentle care for the whole family.",
+        "services": [
+          "Professional Cleaning & Polishing",
+          "Complete Denture"
+        ],
+        "bookService": "Professional Cleaning & Polishing",
+        "image": "images/demo-why-cleaning.webp",
+        "imageAlt": "Demo image of professional dental cleaning on a model",
+        "imageDemo": true,
+        "imageCaption": "Demo image"
+      }
+    ],
+    "strip": [
+      {
+        "icon": "message",
+        "title": "Easy WhatsApp booking",
+        "text": "Send the form, clinic confirms your serial."
+      },
+      {
+        "icon": "building",
+        "title": "New Sector 4 location",
+        "text": "Plot 111, Road 7, Uttara - easy to find."
+      },
+      {
+        "icon": "award",
+        "title": "20,395 Facebook followers",
+        "text": "100% recommend from 15 Facebook reviews."
+      }
+    ],
+    "highlights": [
+      {
+        "icon": "heart-handshake",
+        "title": "Friendly, Patient-First Behaviour",
+        "text": "We listen first, explain every step in simple words and treat you gently - so you feel calm, respected and never afraid to ask questions.",
+        "points": [
+          "Clear explanation",
+          "Gentle, fear-free care",
+          "Respect for your time"
+        ],
+        "image": "images/waiting-lounge-tv.webp",
+        "imageAlt": "Comfortable waiting lounge inside Lumina Dental, Sector 4",
+        "imageCaption": "Waiting lounge at Lumina Dental"
+      },
+      {
+        "icon": "cpu",
+        "title": "Modern Technology Treatment",
+        "text": "Modern equipment and careful digital planning help us treat accurately and comfortably, with every option explained before treatment starts.",
+        "points": [
+          "Modern equipment",
+          "Digital planning",
+          "Accurate, comfortable care"
+        ],
+        "image": "images/consultation-empty.webp",
+        "imageAlt": "Modern consultation room inside Lumina Dental, Sector 4",
+        "imageCaption": "Consultation room at Lumina Dental",
+        "imagePosition": "center 35%"
+      }
+    ]
+  },
+  "services": [
+    {
+      "name": "Root Canal Treatment",
+      "category": "General",
+      "icon": "activity",
+      "summary": "Gentle root canal treatment to relieve pain and save your natural tooth.",
+      "slug": "root-canal-treatment",
+      "image": "images/demo-operatory.webp",
+      "imageDemo": true,
+      "imageAlt": "Demo image for Root Canal Treatment",
+      "whoNeeds": "Deep decay, severe tooth pain, pain on biting, or a tooth that keeps hurting at night.",
+      "whatHappens": "The doctor examines the tooth, removes infected pulp, cleans and seals the canals, then plans a filling or crown to protect the tooth.",
+      "aftercare": [
+        "Take medicine only as prescribed.",
+        "Avoid hard chewing on the treated tooth until restored.",
+        "Return for the planned filling or crown."
+      ]
+    },
+    {
+      "name": "Dental Implant",
+      "category": "Implants & Surgery",
+      "icon": "screw",
+      "summary": "Fixed replacement for missing teeth, planned after a full examination.",
+      "slug": "dental-implant",
+      "image": "images/demo-smile-treatment.webp",
+      "imageDemo": true,
+      "imageAlt": "Demo image for Dental Implant",
+      "whoNeeds": "One or more missing teeth and you want a fixed replacement that does not depend on neighbouring teeth.",
+      "whatHappens": "After examination and planning, an implant is placed in the jaw, healing is reviewed, then a crown is fitted on top.",
+      "aftercare": [
+        "Follow the healing and medicine instructions carefully.",
+        "Keep the area clean and attend review visits.",
+        "Avoid hard food on the implant during healing."
+      ]
+    },
+    {
+      "name": "Orthodontic Treatment",
+      "category": "Orthodontics",
+      "icon": "smile",
+      "summary": "Braces and orthodontic treatment to straighten teeth and correct bite problems.",
+      "slug": "orthodontic-treatment",
+      "image": "images/demo-reception.webp",
+      "imageDemo": true,
+      "imageAlt": "Demo image for Orthodontic Treatment",
+      "whoNeeds": "Crooked, crowded or spaced teeth, or a bite that does not meet properly.",
+      "whatHappens": "The doctor checks teeth and bite, plans braces or orthodontic movement, and reviews progress at regular visits.",
+      "aftercare": [
+        "Brush carefully around braces after meals.",
+        "Avoid very hard and sticky food.",
+        "Do not miss adjustment appointments."
+      ]
+    },
+    {
+      "name": "Zirconium Crown",
+      "category": "General",
+      "icon": "crown",
+      "summary": "Strong, natural-looking zirconium crowns to restore damaged or treated teeth.",
+      "slug": "zirconium-crown",
+      "image": "images/demo-operatory.webp",
+      "imageDemo": true,
+      "imageAlt": "Demo image for Zirconium Crown",
+      "whoNeeds": "A weak, broken or root-canal-treated tooth that needs strong, natural-looking protection.",
+      "whatHappens": "The tooth is shaped, a shade is matched, and a zirconium crown is made and cemented to restore shape and chewing.",
+      "aftercare": [
+        "Avoid biting very hard objects.",
+        "Clean around the crown margin daily.",
+        "Visit the clinic if the bite feels high."
+      ]
+    },
+    {
+      "name": "Smile Design",
+      "category": "Cosmetic",
+      "icon": "wand",
+      "summary": "Cosmetic planning to improve the shape, colour and alignment of your smile.",
+      "slug": "smile-design",
+      "image": "images/treatment-real.webp",
+      "imageDemo": false,
+      "imageAlt": "Smile Design at Lumina Dental",
+      "whoNeeds": "You want to improve the shape, colour, spacing or overall look of your smile.",
+      "whatHappens": "The doctor discusses your goals, examines teeth and gums, and plans a combination such as whitening, fillings or crowns.",
+      "aftercare": [
+        "Follow the agreed treatment sequence.",
+        "Maintain cleaning and polishing visits.",
+        "Results depend on the final treatment plan."
+      ]
+    },
+    {
+      "name": "Cosmetic Filling",
+      "category": "Cosmetic",
+      "icon": "sparkles",
+      "summary": "Tooth-coloured cosmetic fillings for cavities and chipped teeth.",
+      "slug": "cosmetic-filling",
+      "image": "images/demo-smile-treatment.webp",
+      "imageDemo": true,
+      "imageAlt": "Demo image for Cosmetic Filling",
+      "whoNeeds": "Cavities, small chips, worn edges or old fillings that need tooth-coloured repair.",
+      "whatHappens": "Decay is cleaned, the tooth is prepared, and tooth-coloured filling material is shaped and polished.",
+      "aftercare": [
+        "Avoid hard biting for the first day if advised.",
+        "Brush and floss normally.",
+        "Return if you feel pain or a high bite."
+      ]
+    },
+    {
+      "name": "Surgical Extraction",
+      "category": "Implants & Surgery",
+      "icon": "stethoscope",
+      "summary": "Careful surgical removal of difficult or impacted teeth.",
+      "slug": "surgical-extraction",
+      "image": "images/demo-operatory.webp",
+      "imageDemo": true,
+      "imageAlt": "Demo image for Surgical Extraction",
+      "whoNeeds": "Impacted wisdom teeth, badly broken teeth, or teeth that cannot be saved.",
+      "whatHappens": "After examination and anaesthesia, the tooth is removed carefully, the area is cleaned, and recovery instructions are given.",
+      "aftercare": [
+        "Bite the gauze as instructed.",
+        "Use cold compress and prescribed medicine.",
+        "Avoid smoking, spitting and hot food at first."
+      ]
+    },
+    {
+      "name": "Professional Cleaning & Polishing",
+      "category": "General",
+      "icon": "droplets",
+      "summary": "Scaling and polishing to remove tartar and stains for healthy gums.",
+      "slug": "professional-cleaning-polishing",
+      "image": "images/demo-reception.webp",
+      "imageDemo": true,
+      "imageAlt": "Demo image for Professional Cleaning & Polishing",
+      "whoNeeds": "Tartar, stains, bad breath, bleeding gums, or a routine six-monthly clean.",
+      "whatHappens": "Scaling removes tartar above and below the gumline, then polishing smooths and brightens the teeth.",
+      "aftercare": [
+        "Mild sensitivity can be normal for a short time.",
+        "Brush twice daily and clean between teeth.",
+        "Repeat cleaning as the doctor advises."
+      ]
+    },
+    {
+      "name": "Complete Denture",
+      "category": "General",
+      "icon": "layers",
+      "summary": "Complete dentures made to restore eating, speaking and smiling.",
+      "slug": "complete-denture",
+      "image": "images/demo-smile-treatment.webp",
+      "imageDemo": true,
+      "imageAlt": "Demo image for Complete Denture",
+      "whoNeeds": "All teeth missing in the upper or lower jaw and you need help eating, speaking and smiling.",
+      "whatHappens": "Impressions and bite records are taken, a trial denture is checked, then the final denture is fitted and adjusted.",
+      "aftercare": [
+        "Clean the denture daily as instructed.",
+        "Start with soft food while adapting.",
+        "Return for sore-spot adjustments."
+      ]
+    },
+    {
+      "name": "Teeth Whitening",
+      "category": "Cosmetic",
+      "icon": "sun",
+      "summary": "Professional teeth whitening for a brighter, cleaner-looking smile.",
+      "slug": "teeth-whitening",
+      "image": "images/before-after-whitening.webp",
+      "imageDemo": false,
+      "imageAlt": "Teeth Whitening at Lumina Dental",
+      "whoNeeds": "Yellow or stained teeth and you want a brighter, cleaner-looking smile.",
+      "whatHappens": "Teeth and gums are checked and protected, whitening gel is applied, and the final shade is compared after treatment.",
+      "aftercare": [
+        "Avoid tea, coffee and coloured food at first.",
+        "Use a straw for coloured drinks if advised.",
+        "Results vary and are not guaranteed."
+      ]
+    }
+  ],
+  "doctors": [
+    {
+      "slug": "dr-shaila-ahmed-munia",
+      "name": "Dr. Shaila Ahmed Munia",
+      "role": "Doctor, Lumina Dental",
+      "image": "images/doctor-shaila-new.webp",
+      "cardImage": null,
+      "bookable": true,
+      "service": null,
+      "qualifications": [],
+      "positions": [
+        "Doctor associated with Lumina Dental (clinic Facebook posts)"
+      ],
+      "highlights": [],
+      "expertise": [
+        "Smile Design",
+        "Teeth Whitening",
+        "Cosmetic Filling",
+        "Root Canal Treatment"
+      ],
+      "bio": "Dr. Shaila Ahmed Munia sees patients at Lumina Dental in Sector 4, Uttara. She focuses on smile design, teeth whitening, cosmetic filling and root canal treatment, and explains every step clearly before treatment starts.",
+      "imageAlt": "Doctor in consultation room at Lumina Dental",
+      "imagePosition": "center 20%",
+      "profile": {
+        "consultationDays": "Sat–Thu · 10 AM–1 PM & 3–8 PM · Friday closed",
+        "chamber": "Lumina Dental, Plot 111, Road 7, Sector 4, Uttara",
+        "specialtyFocus": [
+          "Smile Design",
+          "Teeth Whitening",
+          "Cosmetic Filling",
+          "Root Canal Treatment"
+        ],
+        "services": [
+          "Smile Design",
+          "Teeth Whitening",
+          "Cosmetic Filling",
+          "Root Canal Treatment",
+          "Professional Cleaning & Polishing"
+        ]
+      }
+    },
+    {
+      "slug": "prof-dr-shahed-jahan",
+      "name": "Prof. Dr. Shahed Jahan",
+      "role": "Principal, Update Dental College & Hospital",
+      "image": "images/prof-shahed-jahan-new.webp",
+      "imageAlt": "Dental surgeon portrait supplied for Prof. Dr. Shahed Jahan",
+      "cardImage": "images/prof-shahed-jahan-poster.webp",
+      "cardImageAlt": "Lumina Dental congratulations poster for Prof. Dr. Shahed Jahan, appointed Principal of Update Dental College and Hospital",
+      "cardImageCaption": "Congratulations poster by Lumina Dental - Prof. Dr. Shahed Jahan appointed Principal, Update Dental College & Hospital. Best wishes from Lumina Dental: Smile, Care, Trust.",
+      "bookable": true,
+      "service": null,
+      "qualifications": [],
+      "positions": [
+        "Principal, Update Dental College & Hospital (congratulations poster by Lumina Dental)"
+      ],
+      "highlights": [
+        "Best wishes from Lumina Dental - Smile, Care, Trust (clinic congratulations poster)"
+      ],
+      "expertise": [
+        "Dental Implant",
+        "Zirconium Crown",
+        "Surgical Extraction",
+        "Complete Denture"
+      ],
+      "bio": "Prof. Dr. Shahed Jahan is Principal of Update Dental College & Hospital, congratulated by Lumina Dental in the clinic poster below. His specialty focus includes dental implants, zirconium crowns, surgical extraction and complete dentures.",
+      "imagePosition": "center 28%",
+      "profile": {
+        "consultationDays": "Sat–Thu · 10 AM–1 PM & 3–8 PM · Friday closed",
+        "chamber": "Lumina Dental, Plot 111, Road 7, Sector 4, Uttara",
+        "specialtyFocus": [
+          "Dental Implant",
+          "Zirconium Crown",
+          "Surgical Extraction",
+          "Complete Denture"
+        ],
+        "services": [
+          "Dental Implant",
+          "Zirconium Crown",
+          "Surgical Extraction",
+          "Complete Denture",
+          "Root Canal Treatment"
+        ]
+      }
+    }
+  ],
+  "results": {
+    "eyebrow": "Smile Results",
+    "title": "Before & after teeth whitening",
+    "text": "A real before and after teeth whitening result shared by the clinic - tooth shade A3 before, C1 after, as shown in the clinic image.",
+    "image": "images/before-after-whitening.webp",
+    "imageAlt": "Before and after teeth whitening at Lumina Dental, shade A3 before and C1 after",
+    "caption": "Teeth whitening result - shade A3 to C1, as shown in the clinic image",
+    "service": "Teeth Whitening",
+    "note": "Results vary from person to person and are not guaranteed. Final shade and suitability are confirmed after examination - please ask the clinic before treatment."
+  },
+  "reviews": {
+    "note": "Honest ratings from public sources, checked 25 Dec 2026. Read the full reviews on Google Maps, or follow the clinic on Facebook.",
+    "googleRating": "3.8",
+    "googleCount": 22,
+    "facebookRecommend": "100% recommend",
+    "facebookCount": 15,
+    "facebookFollowers": "20,395",
+    "items": [],
+    "demoItems": [
+      {
+        "name": "Demo Patient A",
+        "service": "Teeth Whitening",
+        "stars": 5,
+        "text": "Demo review: the before and after shade difference was explained clearly, and the booking process was easy to understand."
+      },
+      {
+        "name": "Demo Patient B",
+        "service": "Root Canal Treatment",
+        "stars": 5,
+        "text": "Demo review: treatment steps and aftercare were explained before starting, so there were no surprises."
+      },
+      {
+        "name": "Demo Patient C",
+        "service": "Professional Cleaning & Polishing",
+        "stars": 4,
+        "text": "Demo review: clean clinic in Sector 4, clear opening hours, and the WhatsApp appointment request was simple to send."
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "src": "images/reception-gold-sign.webp",
+      "caption": "Lumina Dental reception with gold sign",
+      "category": "Clinic",
+      "source": "Clinic photo",
+      "alt": "Lumina Dental reception with gold sign inside the Sector 4 clinic"
+    },
+    {
+      "src": "images/consultation-wide.webp",
+      "caption": "Consultation room at Lumina Dental",
+      "category": "Doctor & Team",
+      "source": "Clinic photo",
+      "alt": "Doctor in the consultation room at Lumina Dental, Sector 4",
+      "position": "center 62%"
+    },
+    {
+      "src": "images/waiting-lounge-tv.webp",
+      "caption": "Waiting lounge at Lumina Dental",
+      "category": "Clinic",
+      "source": "Clinic photo",
+      "alt": "Waiting lounge with sofa and TV inside Lumina Dental"
+    },
+    {
+      "src": "images/interior-plant-glass.webp",
+      "caption": "Clinic interior with plants and glass wall",
+      "category": "Clinic",
+      "source": "Clinic photo",
+      "alt": "Bright clinic interior with plants and glass wall at Lumina Dental",
+      "position": "center 40%"
+    },
+    {
+      "src": "images/consultation-empty.webp",
+      "caption": "Modern consultation room",
+      "category": "Clinic",
+      "source": "Clinic photo",
+      "alt": "Modern consultation room with glass desk at Lumina Dental",
+      "position": "center 35%"
+    },
+    {
+      "src": "images/waiting-lounge-flowers.webp",
+      "caption": "Waiting lounge with flowers",
+      "category": "Clinic",
+      "source": "Clinic photo",
+      "alt": "Waiting lounge with flowers inside Lumina Dental"
+    },
+    {
+      "src": "images/exterior-entrance-sign.webp",
+      "caption": "Clinic entrance and Lumina Dental signboard",
+      "category": "Exterior",
+      "source": "Clinic photo",
+      "alt": "Lumina Dental entrance and signboard, 111 Periwinkle Selina, Sector 4",
+      "position": "center 42%"
+    },
+    {
+      "src": "images/exterior-building-sign.webp",
+      "caption": "Clinic building and signboard, Sector 4",
+      "category": "Exterior",
+      "source": "Clinic photo",
+      "alt": "Lumina Dental building and signboard in Sector 4, Uttara",
+      "position": "center 40%"
+    },
+    {
+      "src": "images/clinic-exterior.webp",
+      "caption": "Lumina Dental new clinic exterior and signboard, Sector 4",
+      "category": "Exterior",
+      "source": "Google Map",
+      "alt": "Lumina Dental new clinic exterior and signboard, Sector 4"
+    },
+    {
+      "src": "images/treatment-real.webp",
+      "caption": "Real treatment photo at Lumina Dental",
+      "category": "Treatment",
+      "source": "Clinic photo",
+      "alt": "Real treatment photo at Lumina Dental - doctor treating an adult patient",
+      "position": "center 30%"
+    },
+    {
+      "src": "images/before-after-whitening.webp",
+      "caption": "Teeth whitening before & after - shade A3 to C1",
+      "category": "Results",
+      "source": "Clinic photo",
+      "alt": "Before and after teeth whitening, shade A3 to C1 - patient consent to be confirmed",
+      "position": "center 50%"
+    },
+    {
+      "src": "images/consultation.webp",
+      "caption": "Consultation room at the new Sector 4 clinic",
+      "category": "Clinic",
+      "source": "Facebook",
+      "alt": "Consultation room at Lumina Dental new Sector 4 clinic",
+      "position": "center 68%"
+    },
+    {
+      "src": "images/exterior-4.webp",
+      "caption": "Lumina Dental signboard and entrance",
+      "category": "Exterior",
+      "source": "Facebook",
+      "alt": "Lumina Dental signboard and entrance"
+    },
+    {
+      "src": "images/doctor-shaila-new.webp",
+      "caption": "Doctor consultation room photo",
+      "category": "Doctor & Team",
+      "source": "Clinic photo",
+      "alt": "Doctor in consultation room at Lumina Dental",
+      "position": "center 20%"
+    },
+    {
+      "src": "images/prof-shahed-jahan-poster.webp",
+      "caption": "Congratulations Prof. Dr. Shahed Jahan - Principal, Update Dental College & Hospital",
+      "category": "Doctor & Team",
+      "source": "Clinic photo",
+      "alt": "Congratulations Prof. Dr. Shahed Jahan - Principal, Update Dental College & Hospital",
+      "position": "center 35%"
+    },
+    {
+      "src": "images/prof-shahed-jahan-new.webp",
+      "caption": "Dental surgeon portrait",
+      "category": "Doctor & Team",
+      "source": "Clinic photo",
+      "alt": "Dental surgeon portrait - Prof. Dr. Shahed Jahan identity and Lumina role to be confirmed",
+      "position": "center 28%"
+    },
+    {
+      "src": "images/demo-why-braces.webp",
+      "caption": "Demo image - orthodontic braces smile",
+      "category": "Treatment",
+      "source": "Demo image",
+      "alt": "Demo image - orthodontic braces smile",
+      "demo": true
+    },
+    {
+      "src": "images/demo-why-implant.webp",
+      "caption": "Demo image - dental implant model",
+      "category": "Treatment",
+      "source": "Demo image",
+      "alt": "Demo image - dental implant model",
+      "demo": true
+    },
+    {
+      "src": "images/demo-why-crown.webp",
+      "caption": "Demo image - zirconium crown and dental model",
+      "category": "Treatment",
+      "source": "Demo image",
+      "alt": "Demo image - zirconium crown and dental model",
+      "demo": true
+    },
+    {
+      "src": "images/demo-why-cleaning.webp",
+      "caption": "Demo image - professional cleaning on a dental model",
+      "category": "Treatment",
+      "source": "Demo image",
+      "alt": "Demo image - professional cleaning on a dental model",
+      "demo": true
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where is Lumina Dental located now?",
+      "a": "Lumina Dental is now at Plot 111, Road 7, Sector 4, Uttara, Dhaka-1230 (111 Periwinkle Selina). The clinic moved from Sector 9 in late 2026, so please use the new Sector 4 address."
+    },
+    {
+      "q": "What are the opening hours?",
+      "a": "Saturday to Thursday, 10:00 AM to 1:00 PM and 3:00 PM to 8:00 PM. The clinic is closed on Friday and during the lunch break from 1:00 PM to 3:00 PM."
+    },
+    {
+      "q": "How do I book an appointment?",
+      "a": "Fill in the appointment form with your name, phone, service, preferred doctor, date and time. It prepares a ready message for the clinic - just press send and the clinic will confirm your serial. You can also call 01730-204001."
+    },
+    {
+      "q": "Which treatments are available?",
+      "a": "Root canal treatment, dental implant, orthodontic treatment, zirconium crown, smile design, cosmetic filling, surgical extraction, professional cleaning and polishing, complete denture and teeth whitening."
+    },
+    {
+      "q": "How much does treatment cost?",
+      "a": "Please confirm the treatment cost with the clinic. The final cost depends on your individual case and is confirmed after examination."
+    },
+    {
+      "q": "Who are the doctors at Lumina Dental?",
+      "a": "Dr. Shaila Ahmed Munia is the doctor associated with the clinic in its public Facebook posts. Lumina Dental also congratulated Prof. Dr. Shahed Jahan, Principal of Update Dental College & Hospital. Full qualifications, roles and team details are to be confirmed by the clinic."
+    },
+    {
+      "q": "What should I bring to my first visit?",
+      "a": "Please bring any previous prescriptions, dental X-rays or reports you have, and a list of medicines you take regularly. This helps the doctor plan your treatment safely."
+    },
+    {
+      "q": "Is the appointment confirmed as soon as I send the form?",
+      "a": "No. The form sends an appointment request on WhatsApp. Your serial is confirmed only when the clinic replies and confirms the time."
+    },
+    {
+      "q": "Will my teeth whitening result look exactly like the photo?",
+      "a": "Not exactly. The clinic photo shows shade A3 before and C1 after for one case. Results vary from person to person and are not guaranteed; suitability is confirmed after examination."
+    },
+    {
+      "q": "Is parking available at the clinic?",
+      "a": "Parking details are to be confirmed by the clinic. Please call 01730-204001 before your visit, or use Get Directions on the map to reach Plot 111, Road 7, Sector 4, Uttara."
+    },
+    {
+      "q": "How can I pay for treatment?",
+      "a": "Payment methods are to be confirmed by the clinic. Please ask about cash, card or mobile payment options when the clinic confirms your serial."
+    },
+    {
+      "q": "Are the reviews on this site final?",
+      "a": "This is a demo concept website. Demo reviews, demo blog articles and demo images are clearly labelled and will be replaced or confirmed by the clinic before launch."
+    }
+  ],
+  "googleMap": {
+    "embedUrl": "https://www.google.com/maps?q=23.8633668,90.4005588&z=17&output=embed",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=23.8633668,90.4005588",
+    "searchUrl": "https://www.google.com/maps/place/LUMINA+DENTAL/@23.8633668,90.4005588,17z/data=!4m6!3m5!1s0x3755c50013c9b6af:0xa6996fca59ee6ff1!8m2!3d23.8633668!4d90.4005588!16s%2Fg%2F11vy3zxd5p?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+    "listingUrl": "https://www.google.com/maps/place/LUMINA+DENTAL/@23.8633668,90.4005588,17z/data=!4m6!3m5!1s0x3755c50013c9b6af:0xa6996fca59ee6ff1!8m2!3d23.8633668!4d90.4005588!16s%2Fg%2F11vy3zxd5p?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+    "latitude": 23.8633668,
+    "longitude": 90.4005588,
+    "listingName": "LUMINA DENTAL"
+  },
+  "social": {
+    "facebook": [
+      {
+        "name": "Lumina Dental",
+        "handle": "facebook.com/luminadentalbd",
+        "url": "https://www.facebook.com/luminadentalbd",
+        "note": "20,395 followers · 100% recommend (15 reviews). Clinic updates and new-location news."
+      }
+    ],
+    "note": "Official Facebook page embedded: facebook.com/luminadentalbd - 20,395 followers, 100% recommend (15 reviews).",
+    "cards": [
+      {
+        "platform": "Facebook",
+        "verified": true,
+        "handle": "facebook.com/luminadentalbd",
+        "stat": "20,395 followers",
+        "sub": "100% recommend · 15 reviews",
+        "text": "Clinic updates, treatment photos and new-location news on our official Facebook page.",
+        "image": "images/clinic-exterior.webp",
+        "imageAlt": "Lumina Dental signboard and exterior, Sector 4 Uttara",
+        "cta": "Follow on Facebook",
+        "cta2": "Message Page",
+        "position": "center 40%"
+      }
+    ]
+  },
+  "imageSources": {
+    "realFacebookGoogle": [
+      "hero-consultation.webp",
+      "consultation.webp",
+      "clinic-exterior.webp",
+      "exterior-1.webp",
+      "exterior-2.webp",
+      "exterior-3.webp",
+      "exterior-4.webp",
+      "treatment-real.webp",
+      "before-after-whitening.webp",
+      "prof-shahed-jahan-poster.webp",
+      "prof-shahed-jahan-new.webp (Monir-supplied portrait, identity to confirm)",
+      "doctor-shaila-new.webp (Monir-supplied consultation photo, identity to confirm)"
+    ],
+    "generatedDemo": [
+      "demo-operatory.webp",
+      "demo-reception.webp",
+      "demo-smile-treatment.webp"
+    ],
+    "suppliedDemo": [
+      "hero-dentist-cutout.webp (transparent dentist cutout supplied for the hero, identity not confirmed, labelled Demo hero image)"
+    ],
+    "note": "Real images: Facebook/Google consultation + exterior photos, plus clinic-supplied treatment photo (duplicate upload used once), before/after whitening image and Prof. Dr. Shahed Jahan congratulations poster (portrait cropped from poster). Generated demo images are labelled Demo image wherever shown and are not photos of Lumina Dental. The hero dentist cutout is a supplied demo image with unconfirmed identity and is labelled Demo hero image."
+  },
+  "trustStrip": [
+    {
+      "value": "20,395",
+      "label": "Facebook followers"
+    },
+    {
+      "value": "10",
+      "label": "Dental services"
+    },
+    {
+      "value": "Sector 4",
+      "label": "New Uttara location"
+    },
+    {
+      "value": "Sat–Thu",
+      "label": "10 AM–1 PM & 3–8 PM"
+    }
+  ],
+  "bookingSteps": [
+    {
+      "step": "1",
+      "title": "Choose service & doctor",
+      "text": "Pick your treatment, preferred doctor, date and time in the form."
+    },
+    {
+      "step": "2",
+      "title": "Send WhatsApp request",
+      "text": "The form prepares a ready WhatsApp message - just press send."
+    },
+    {
+      "step": "3",
+      "title": "Clinic confirms your serial",
+      "text": "The clinic replies and confirms your appointment time. Friday closed; lunch break 1–3 PM."
+    }
+  ],
+  "demoData": {
+    "note": "Verified clinic data and demo data are separated. Every demo item below is labelled Demo on the website and must be replaced or confirmed by Lumina Dental before launch.",
+    "items": [
+      "Demo doctor profile: specialty focus, qualification placeholder, experience placeholder, about text (doctors[].profile)",
+      "3 demo patient reviews (reviews.demoItems)",
+      "9 demo blog articles (blog-data.json)",
+      "Generated demo images: demo-operatory, demo-reception, demo-smile-treatment, and service cards using them",
+      "Sitemap/robots demo domain",
+      "Generated demo images for Why Patients Choose cards: demo-why-implant, demo-why-braces, demo-why-crown, demo-why-cleaning (labelled Demo image)"
+    ],
+    "verified": [
+      "Clinic name, Sector 4 address, phone 01730-204001, hours Sat-Thu 10-1 & 3-8 Friday closed",
+      "10 service names",
+      "Dr. Shaila Ahmed Munia association; Prof. Dr. Shahed Jahan Principal, Update Dental College & Hospital (poster)",
+      "Google 3.8/22, Facebook 100% recommend (15), 20,395 followers",
+      "Real exterior, consultation, treatment and before/after whitening images",
+      "Exact map pin 23.8633668, 90.4005588"
+    ],
+    "toConfirm": [
+      "WhatsApp on 01730-204001",
+      "Prof. Dr. Shahed Jahan role/chamber days at Lumina",
+      "Doctor qualifications, experience, team, consultation photo identity",
+      "Final treatment costs, payment methods, parking, official email, domain",
+      "Before/after patient consent"
+    ]
+  },
+  "aboutSection": {
+    "eyebrow": "About Lumina Dental",
+    "heading": "About Lumina Dental",
+    "tagline": "Elevate Your Smile, Illuminate Your Life",
+    "intro": "Complete dental care in Sector 4, Uttara - from cleaning and fillings to implants, braces and smile design.",
+    "story": [
+      "Lumina Dental is now at Plot 111, Road 7, Sector 4, Uttara (111 Periwinkle Selina). The old Sector 9 address is no longer current.",
+      "Every treatment is explained clearly before it starts, so you can decide with confidence."
+    ],
+    "images": [
+      {
+        "src": "images/reception-gold-sign.webp",
+        "alt": "Lumina Dental reception with gold sign inside the Sector 4 clinic",
+        "caption": "Lumina Dental reception - Sector 4, Uttara.",
+        "demo": false
+      }
+    ],
+    "serviceGroups": [
+      {
+        "title": "General & Family Care",
+        "icon": "shield-check",
+        "note": "Everyday care for healthy teeth and gums.",
+        "services": [
+          "Professional Cleaning & Polishing",
+          "Cosmetic Filling"
+        ]
+      },
+      {
+        "title": "Restorative Care",
+        "icon": "crown",
+        "note": "Save and rebuild damaged or missing teeth.",
+        "services": [
+          "Root Canal Treatment",
+          "Zirconium Crown",
+          "Complete Denture"
+        ]
+      },
+      {
+        "title": "Implant & Surgical Care",
+        "icon": "stethoscope",
+        "note": "Fixed replacements and careful surgery.",
+        "services": [
+          "Dental Implant",
+          "Surgical Extraction"
+        ]
+      },
+      {
+        "title": "Orthodontics",
+        "icon": "smile",
+        "note": "Straighten teeth and correct the bite.",
+        "services": [
+          "Orthodontic Treatment"
+        ]
+      },
+      {
+        "title": "Cosmetic & Smile Care",
+        "icon": "sparkles",
+        "note": "A brighter, more confident smile.",
+        "services": [
+          "Smile Design",
+          "Teeth Whitening"
+        ]
+      }
+    ],
+    "trustPoints": [
+      {
+        "value": "20,395",
+        "label": "Facebook followers"
+      },
+      {
+        "value": "100%",
+        "label": "Recommend on Facebook (15 reviews)"
+      },
+      {
+        "value": "10",
+        "label": "Dental services in one clinic"
+      },
+      {
+        "value": "Sat-Thu",
+        "label": "10 AM-1 PM & 3-8 PM · Friday closed"
+      }
+    ],
+    "verifiedNote": "Clinic name, address, phone, hours, service names and Facebook numbers are from public clinic sources."
+  },
+  "galleryNote": "Real photos of Lumina Dental - reception, consultation rooms, waiting lounge, treatment and the Sector 4 building. Demo images are labelled and are not photos of Lumina Dental."
+}

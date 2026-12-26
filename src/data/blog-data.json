@@ -1,0 +1,373 @@
+{
+ "note": "Demo articles - general dental information only, written for this demo concept website. The clinic will replace them with its own content before launch. No article is a diagnosis, cost quote, or guaranteed result.",
+ "author": "Lumina Dental Team (Demo)",
+ "articles": [
+  {
+   "slug": "root-canal-treatment-signs",
+   "title": "Root Canal Treatment: Signs You May Need One",
+   "category": "Root Canal",
+   "excerpt": "Lingering tooth pain, sensitivity that does not settle, or pain when biting can point to a problem inside the tooth. Here is how root canal treatment helps save a natural tooth.",
+   "readTime": "4 min read",
+   "author": "Lumina Dental Team (Demo)",
+   "image": "images/demo-operatory.webp",
+   "imageAlt": "Demo image of a modern dental treatment room",
+   "imageDemo": true,
+   "service": "Root Canal Treatment",
+   "sections": [
+    {
+     "heading": "What happens inside a painful tooth",
+     "paragraphs": [
+      "Inside every tooth is a soft tissue called the pulp, which contains nerves and blood vessels. Deep decay, a crack, or a heavy filling can let bacteria reach the pulp. Once the pulp becomes inflamed or infected, pain often becomes hard to ignore and the infection can spread to the bone around the root tip.",
+      "Root canal treatment removes the infected pulp, cleans and disinfects the inside of the roots, and seals the space. The aim is to relieve pain and keep your natural tooth working instead of removing it."
+     ],
+     "list": []
+    },
+    {
+     "heading": "Signs worth getting checked",
+     "paragraphs": [
+      "No single symptom proves you need a root canal - an examination and usually an X-ray are needed. Book a check-up if you notice any of the following:"
+     ],
+     "list": [
+      "Pain that lingers after hot or cold food and drink",
+      "Throbbing pain that wakes you at night",
+      "Pain or pressure when biting or tapping the tooth",
+      "A pimple-like swelling on the gum near a tooth",
+      "A tooth that has darkened after injury or deep decay"
+     ]
+    },
+    {
+     "heading": "What to expect and aftercare",
+     "paragraphs": [
+      "Treatment is usually completed in one or two visits under local anaesthesia, so the area is numb. After treatment the tooth may feel tender for a few days. Because a treated tooth can become more brittle over time, your dentist may recommend a crown to protect it, especially for back teeth that take heavy biting force.",
+      "This article is general information only and is not a diagnosis. If you have swelling, fever, or severe pain, contact a dental clinic promptly."
+     ],
+     "list": []
+    }
+   ]
+  },
+  {
+   "slug": "dental-implant-care-guide",
+   "title": "Dental Implants: A Simple Care Guide",
+   "category": "Implants",
+   "excerpt": "A dental implant replaces a missing tooth root and supports a natural-looking crown. Good daily care and regular check-ups help an implant last for many years.",
+   "readTime": "4 min read",
+   "author": "Lumina Dental Team (Demo)",
+   "image": "images/treatment-real.webp",
+   "imageAlt": "Real treatment photo at Lumina Dental",
+   "imageDemo": false,
+   "service": "Dental Implant",
+   "sections": [
+    {
+     "heading": "What a dental implant is",
+     "paragraphs": [
+      "A dental implant is a small post placed in the jawbone to act like an artificial tooth root. After a healing period, a crown is fixed on top so you can bite, speak, and smile with a fixed tooth that does not rely on neighbouring teeth for support.",
+      "Suitability depends on bone volume, gum health, general health, and habits such as smoking. A full examination and imaging are needed before any plan is made."
+     ],
+     "list": []
+    },
+    {
+     "heading": "Daily care at home",
+     "paragraphs": [
+      "Implants cannot get decay, but the gum and bone around them can still become inflamed if plaque builds up. Treat an implant like a natural tooth - and a little more carefully around the gum line:"
+     ],
+     "list": [
+      "Brush twice a day with a soft brush and fluoride toothpaste",
+      "Clean between teeth daily with floss or interdental brushes",
+      "Avoid biting very hard objects with the implant crown",
+      "Keep regular professional cleaning and review visits"
+     ]
+    },
+    {
+     "heading": "When to call the clinic",
+     "paragraphs": [
+      "Contact the clinic if you notice bleeding that does not settle, swelling, pain, a loose-feeling crown, or a bad taste around the implant. Early review usually makes problems easier to manage.",
+      "This is general information only. Your own treatment plan, timeline, and cost are confirmed after examination."
+     ],
+     "list": []
+    }
+   ]
+  },
+  {
+   "slug": "braces-orthodontics-guide",
+   "title": "Braces and Orthodontics: A Beginner Guide",
+   "category": "Orthodontics",
+   "excerpt": "Crooked, crowded, or spaced teeth can affect cleaning, biting, and confidence. Orthodontic treatment moves teeth gradually into a healthier position.",
+   "readTime": "4 min read",
+   "author": "Lumina Dental Team (Demo)",
+   "image": "images/consultation.webp",
+   "imageAlt": "Consultation room at Lumina Dental",
+   "imageDemo": false,
+   "service": "Orthodontic Treatment",
+   "sections": [
+    {
+     "heading": "Why teeth are straightened",
+     "paragraphs": [
+      "Orthodontic treatment is not only about appearance. Well-aligned teeth are easier to clean, the bite works more evenly, and crowded areas that trap plaque are reduced. Treatment may involve fixed braces or other appliances depending on age and the type of bite problem.",
+      "A proper assessment includes examination of the teeth, jaws, and bite, and often photographs and X-rays before a plan and timeline are discussed."
+     ],
+     "list": []
+    },
+    {
+     "heading": "Life with braces",
+     "paragraphs": [
+      "Braces need a little extra care, but most people adjust within a few weeks:"
+     ],
+     "list": [
+      "Brush carefully around brackets and wires after meals",
+      "Use interdental brushes to clean under the wire",
+      "Avoid very sticky and very hard foods that can break brackets",
+      "Attend adjustment visits on schedule so teeth keep moving as planned",
+      "Wear retainers after treatment exactly as instructed"
+     ]
+    },
+    {
+     "heading": "How long does it take?",
+     "paragraphs": [
+      "Treatment time varies widely with the complexity of the case, growth, and how well instructions are followed. Your orthodontist will give an estimate after assessment - be cautious of any promise of an exact finish date before your teeth have been examined."
+     ],
+     "list": []
+    }
+   ]
+  },
+  {
+   "slug": "teeth-whitening-before-after-care",
+   "title": "Teeth Whitening: Before and After Care",
+   "category": "Cosmetic",
+   "excerpt": "Professional whitening can brighten tooth shade - our clinic image shows a result from shade A3 to C1. Here is how to prepare and how to keep the result looking fresh.",
+   "readTime": "3 min read",
+   "author": "Lumina Dental Team (Demo)",
+   "image": "images/before-after-whitening.webp",
+   "imageAlt": "Before and after teeth whitening, shade A3 to C1",
+   "imageDemo": false,
+   "service": "Teeth Whitening",
+   "sections": [
+    {
+     "heading": "Before whitening",
+     "paragraphs": [
+      "Whitening works on natural tooth enamel. Existing fillings, crowns, and veneers do not change colour, so their shade should be discussed first. A cleaning before whitening removes surface stain and tartar so the whitening gel can work evenly.",
+      "Tell your dentist about sensitivity, gum problems, or any treatment you are planning, so whitening can be timed safely with other work."
+     ],
+     "list": []
+    },
+    {
+     "heading": "After whitening",
+     "paragraphs": [
+      "Teeth can be more sensitive and can pick up colour more easily in the first days after whitening. Simple habits help protect the result:"
+     ],
+     "list": [
+      "For the first 24-48 hours, avoid tea, coffee, coloured drinks, and smoking",
+      "Choose light-coloured foods for the first two days",
+      "Use a sensitivity toothpaste if teeth feel zingy",
+      "Keep up twice-daily brushing and daily cleaning between teeth"
+     ]
+    },
+    {
+     "heading": "How long does it last?",
+     "paragraphs": [
+      "How long whitening lasts depends on diet, smoking, and oral hygiene, so no exact duration can be guaranteed. Results also vary from person to person - the A3 to C1 change in our clinic image is one result, not a promise for every patient. Your dentist will confirm suitability and expected shade after examination."
+     ],
+     "list": []
+    }
+   ]
+  },
+  {
+   "slug": "professional-cleaning-scaling",
+   "title": "Why Professional Cleaning and Scaling Matters",
+   "category": "General Dentistry",
+   "excerpt": "Even careful brushing misses tartar that hardens below the gum line. Professional cleaning removes it and helps keep gums healthy.",
+   "readTime": "3 min read",
+   "author": "Lumina Dental Team (Demo)",
+   "image": "images/demo-smile-treatment.webp",
+   "imageAlt": "Demo image of smile treatment in a dental clinic",
+   "imageDemo": true,
+   "service": "Professional Cleaning & Polishing",
+   "sections": [
+    {
+     "heading": "Plaque, tartar, and gum disease",
+     "paragraphs": [
+      "Plaque is a soft film of bacteria that forms on teeth every day. If it is not removed, it hardens into tartar (calculus), which brushing cannot remove. Tartar near the gum line irritates the gums, causing bleeding, bad breath, and over time gum disease that can loosen teeth.",
+      "Professional cleaning uses special instruments to remove plaque and tartar above and below the gum line, followed by polishing to smooth the tooth surface."
+     ],
+     "list": []
+    },
+    {
+     "heading": "Signs you may be due for cleaning",
+     "paragraphs": [],
+     "list": [
+      "Gums that bleed when brushing or flossing",
+      "Persistent bad breath or a bad taste",
+      "Visible yellow or brown deposits near the gum line",
+      "Gums that look red, swollen, or have pulled away from teeth"
+     ]
+    },
+    {
+     "heading": "How often?",
+     "paragraphs": [
+      "Many people benefit from professional cleaning every six to twelve months, but the right interval depends on your gum health, tartar build-up, and medical history. Your dentist will recommend a schedule after examining your gums. Cleaning does not whiten teeth like bleaching, but removing surface stain often makes teeth look brighter."
+     ],
+     "list": []
+    }
+   ]
+  },
+  {
+   "slug": "zirconium-crown-vs-normal-crown",
+   "title": "Zirconium Crown vs Normal Crown: What Is the Difference?",
+   "category": "Crowns",
+   "excerpt": "Crowns protect weak or heavily filled teeth. Zirconium crowns are known for strength and a natural look - here is how they compare with other crown types.",
+   "readTime": "4 min read",
+   "author": "Lumina Dental Team (Demo)",
+   "image": "images/demo-reception.webp",
+   "imageAlt": "Demo image of a modern dental clinic reception",
+   "imageDemo": true,
+   "service": "Zirconium Crown",
+   "sections": [
+    {
+     "heading": "Why a tooth needs a crown",
+     "paragraphs": [
+      "A crown covers the whole visible part of a tooth to restore its shape and strength. It may be recommended after root canal treatment, for a cracked tooth, or when a large filling leaves too little natural tooth to hold together safely."
+     ],
+     "list": []
+    },
+    {
+     "heading": "Comparing crown materials",
+     "paragraphs": [
+      "The best material depends on the tooth position, biting forces, appearance goals, and budget. In general:"
+     ],
+     "list": [
+      "Zirconium: very strong, tooth-coloured, no dark metal edge at the gum line",
+      "Metal-ceramic: strong and widely used, but a dark line can show at the gum over time",
+      "Full ceramic: excellent appearance for front teeth, chosen case by case",
+      "Full metal: durable for back teeth, but silver or gold in colour"
+     ]
+    },
+    {
+     "heading": "Care and lifespan",
+     "paragraphs": [
+      "Crowns still need brushing, cleaning between teeth, and regular check-ups, because decay can start at the crown edge. Avoid biting ice or opening packets with crowned teeth. Your dentist will confirm the suitable material and final cost after examination - no crown type is right for every tooth."
+     ],
+     "list": []
+    }
+   ]
+  },
+  {
+   "slug": "cosmetic-filling-guide",
+   "title": "Cosmetic Fillings: Repairing Teeth Naturally",
+   "category": "Cosmetic",
+   "excerpt": "Tooth-coloured cosmetic fillings repair decay and small chips while blending with your natural tooth. Here is when they are used and how to care for them.",
+   "readTime": "3 min read",
+   "author": "Lumina Dental Team (Demo)",
+   "image": "images/treatment-real.webp",
+   "imageAlt": "Real treatment photo at Lumina Dental",
+   "imageDemo": false,
+   "service": "Cosmetic Filling",
+   "sections": [
+    {
+     "heading": "What a cosmetic filling does",
+     "paragraphs": [
+      "A cosmetic (composite) filling is a tooth-coloured material bonded to the tooth after decay or damaged tissue is removed. Because it bonds to the tooth and can be shaped precisely, it often needs less healthy tooth removed than older filling types, and the result blends with the surrounding enamel."
+     ],
+     "list": []
+    },
+    {
+     "heading": "When fillings are a good option",
+     "paragraphs": [],
+     "list": [
+      "Small to medium cavities, including front teeth",
+      "Chipped or worn edges that need reshaping",
+      "Replacing an old, leaking, or unsightly filling",
+      "Closing very small gaps in selected cases"
+     ]
+    },
+    {
+     "heading": "Looking after fillings",
+     "paragraphs": [
+      "Fillings can stain and wear over time, especially with tea, coffee, and smoking. Brush twice daily, clean between teeth, and avoid biting very hard foods on a newly filled tooth. If a filling feels high, rough, or sensitive for more than a few days, book a review so the bite can be checked and adjusted."
+     ],
+     "list": []
+    }
+   ]
+  },
+  {
+   "slug": "wisdom-tooth-extraction-recovery",
+   "title": "Wisdom Tooth and Surgical Extraction: Recovery Tips",
+   "category": "Oral Surgery",
+   "excerpt": "A painful or impacted wisdom tooth sometimes needs surgical removal. Knowing what to expect makes recovery calmer and safer.",
+   "readTime": "4 min read",
+   "author": "Lumina Dental Team (Demo)",
+   "image": "images/demo-operatory.webp",
+   "imageAlt": "Demo image of a modern dental treatment room",
+   "imageDemo": true,
+   "service": "Surgical Extraction",
+   "sections": [
+    {
+     "heading": "Why wisdom teeth cause trouble",
+     "paragraphs": [
+      "Wisdom teeth are the last molars to appear, usually in late teens or early twenties. There is often not enough space, so a wisdom tooth may come through at an angle, stay partly buried, or trap food and bacteria under the gum flap. Repeated infection, decay, or damage to the neighbouring tooth are common reasons removal is advised.",
+      "An X-ray shows the position of the tooth and its roots before any decision is made."
+     ],
+     "list": []
+    },
+    {
+     "heading": "Recovery in the first days",
+     "paragraphs": [
+      "Some swelling, stiffness, and soreness for a few days is normal after surgical extraction. These steps support healing:"
+     ],
+     "list": [
+      "Bite on the gauze as instructed and rest on the first day",
+      "Use a cold pack on the cheek in short intervals for swelling",
+      "Eat soft, cool foods and avoid very hot drinks at first",
+      "Do not smoke, spit forcefully, or use a straw while the clot forms",
+      "From the next day, rinse gently with warm salt water if advised",
+      "Take medicines only as prescribed or directed"
+     ]
+    },
+    {
+     "heading": "When to seek help",
+     "paragraphs": [
+      "Contact the clinic if bleeding does not slow, pain worsens after a few days instead of improving, swelling increases, or you develop fever or difficulty opening your mouth or swallowing. This article is general information - follow the specific instructions given after your own treatment."
+     ],
+     "list": []
+    }
+   ]
+  },
+  {
+   "slug": "complete-denture-care",
+   "title": "Complete Denture Care: Comfort, Cleaning and Fit",
+   "category": "Dentures",
+   "excerpt": "Complete dentures restore eating, speaking, and smiling when all teeth in a jaw are missing. Daily care and regular fit checks keep them comfortable.",
+   "readTime": "3 min read",
+   "author": "Lumina Dental Team (Demo)",
+   "image": "images/exterior-4.webp",
+   "imageAlt": "Lumina Dental signboard and entrance",
+   "imageDemo": false,
+   "service": "Complete Denture",
+   "sections": [
+    {
+     "heading": "Getting used to new dentures",
+     "paragraphs": [
+      "New dentures take practice. Speech and eating usually feel awkward for the first days or weeks, and sore spots can appear as the gums adjust. Start with soft foods cut into small pieces, chew slowly on both sides, and return for adjustment visits rather than trying to fix sore areas yourself."
+     ],
+     "list": []
+    },
+    {
+     "heading": "Daily cleaning routine",
+     "paragraphs": [],
+     "list": [
+      "Remove dentures and brush them daily with a soft brush and denture cleaner or mild soap",
+      "Brush your gums, tongue, and palate gently every morning",
+      "Rinse dentures after meals to remove food debris",
+      "Store dentures in clean water or solution overnight unless advised otherwise",
+      "Never use hot water, which can warp the denture base"
+     ]
+    },
+    {
+     "heading": "Fit changes over time",
+     "paragraphs": [
+      "Gums and bone slowly change shape after teeth are lost, so a denture that once fitted well can become loose. Loose dentures can cause sores and make eating difficult. Regular reviews let the clinic reline, adjust, or remake dentures when needed. If a denture cracks or a tooth breaks off, do not glue it at home - bring it to the clinic for proper repair."
+     ],
+     "list": []
+    }
+   ]
+  }
+ ]
+}

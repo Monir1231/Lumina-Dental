@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Demo concept sitemap: replace domain with clinic live domain before launch. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.luminadentalbd.com/#/</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/about</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/services</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/doctors</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/doctors/dr-shaila-ahmed-munia</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/doctors/prof-dr-shahed-jahan</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/gallery</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/reviews</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/results</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/blog</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/appointment</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/faq</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/contact</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/blog/root-canal-treatment-signs</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/blog/dental-implant-care-guide</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/blog/braces-orthodontics-guide</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/blog/teeth-whitening-before-after-care</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/blog/professional-cleaning-scaling</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/blog/zirconium-crown-vs-normal-crown</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/blog/cosmetic-filling-guide</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/blog/wisdom-tooth-extraction-recovery</loc></url>
+  <url><loc>https://www.luminadentalbd.com/#/blog/complete-denture-care</loc></url>
+</urlset>
